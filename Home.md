@@ -23,6 +23,8 @@ All modern clocks use oscillation. Although the mechanisms they use vary, all os
 
 •	In atomic clocks the controller is an evacuated microwave cavity attached to a microwave oscillator controlled by a microprocessor. A thin gas of caesium atoms is released into the cavity where they are exposed to microwaves. A laser measures how many atoms have absorbed the microwaves, and an electronic feedback control system called a phase-locked loop tunes the microwave oscillator until it is at the frequency that causes the atoms to vibrate and absorb the microwaves.
 
+ ![](https://s-media-cache-ak0.pinimg.com/originals/37/fd/c6/37fdc6bcd229551e84d1bda8714abe12.jpg)
+
 4} Components and Sub-Components
 The internal mechanism of a watch, excluding the face and hands, is called the movement. All mechanical watches have these five parts:
 
