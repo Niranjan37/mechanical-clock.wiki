@@ -1,14 +1,15 @@
-![mechanical clock](https://i.ytimg.com/vi/QJ_tt9Cdxh4/maxresdefault.jpg)MECHANICAL CLOCK
+# MECHANICAL CLOCK
+![mechanical clock](https://i.ytimg.com/vi/QJ_tt9Cdxh4/maxresdefault.jpg)
 A clock is an instrument used to measure, keep, and indicate time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units: the day, the lunar month, and the year. Devices operating on several physical processes have been used over the millennia.
 
 
-1} The History Of Mechanical Clocks
+## 1} The History Of Mechanical Clocks
 The mechanical clock was invented in the Middle Ages. Who made the first one and when is not known but it was around the end of the 13th century. In 1309 a clock is recorded in a church in Italy. The oldest working clock in the world is in Salisbury Cathedral.
 
-2} Operation/Working
+## 2} Operation/Working
 All modern clocks use oscillation. Although the mechanisms they use vary, all oscillating clocks, mechanical, digital and atomic, work similarly and can be divided into analogous parts. They consist of an object that repeats the same motion over and over again, an oscillator, with a precisely constant time interval between each repetition, or 'beat'. Attached to the oscillator is a controller device, which sustains the oscillator's motion by replacing the energy it loses to friction and converts its oscillations into a series of pulses. The pulses are then counted by some type of counter, and the number of counts is converted into convenient units, usually seconds, minutes, hours, etc. Finally some kind of indicator displays the result in a human readable form. (link: )
 
-3} Power source
+## 3} Power source
 (1)In mechanical clocks, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
 
 (2)In electric clocks, the power source is either a battery or the AC power line. In clocks that use AC power, a small backup battery is often included to keep the clock running.
@@ -25,7 +26,7 @@ All modern clocks use oscillation. Although the mechanisms they use vary, all os
 
  ![](https://s-media-cache-ak0.pinimg.com/originals/37/fd/c6/37fdc6bcd229551e84d1bda8714abe12.jpg)
 
-4} Components and Sub-Components
+## 4} Components and Sub-Components
 The internal mechanism of a watch, excluding the face and hands, is called the movement. All mechanical watches have these five parts:
 
 A mainspring,[4] which stores mechanical energy to power the watch.
@@ -50,14 +51,14 @@ An indicating dial, usually a traditional clock face with rotating hands, to dis
 
 *Repeater—a watch that chimes the hours audibly at the press of a button. This rare complication was originally used before artificial lighting to check what time it was in the dark. These complex mechanisms are now only found as novelties in extremely expensive luxury watches.
 
-5} Types of Clocks
+## 5} Types of Clocks
 Clocks can be classified by the type of time display, as well as by the method of timekeeping.
 
 A modern quartz clock with a 24-hour face
 
 A linear clock at London's Piccadilly Circus tube station. The 24 hour band moves across the static map, keeping pace with the apparent movement of the sun above ground, and a pointer fixed on London points to the current time. Analog clocks usually use a clock face which indicates time using rotating pointers called "hands" on a fixed numbered dial or dials. The standard clock face, known universally throughout the world, has a short "hour hand" which indicates the hour on a circular dial of 12 hours, making two revolutions per day, and a longer "minute hand" which indicates the minutes in the current hour on the same dial, which is also divided into 60 minutes. It may also have a "second hand" which indicates the seconds in the current minute. The only other widely used clock face today is the 24 hour analog dial, because of the use of 24 hour time in military organizations and timetables. Before the modern clock face was standardized during the Industrial Revolution, many other face designs were used throughout the years, including dials divided into 6, 8, 10, and 24 hours.
 
-6} Purposes of Clock
+## 6} Purposes of Clock
 It is one of the basic essentials for the man kind !!!!!!
 
 *Clocks in modern world
@@ -66,16 +67,17 @@ A Clock mechanisms are also used to drive devices such as solar trackers and ast
 
 Most digital computers depend on an internal signal at constant frequency to synchronize processing; this is referred to as a clock signal. (A few research projects are developing CPUs based on asynchronous circuits.) Some equipment, including computers, also maintains time and date for use as required; this is referred to as time-of-day clock, and is distinct from the system clock signal, although possibly based on counting its cycles.
 
-7} Time standards
+## 7} Time standards
 Main articles: Time standard and Atomic clock For some scientific work timing of the utmost accuracy is essential. It is also necessary to have a standard of the maximum accuracy against which working clocks can be calibrated. An ideal clock would give the time to unlimited accuracy, but this is not realisable. Many physical processes, in particular including some transitions between atomic energy levels, occur at exceedingly stable frequency; counting cycles of such a process can give a very accurate and consistent time—clocks which work this way are usually called atomic clocks. Such clocks are typically large, very expensive, require a controlled environment, and are far more accurate than required for most purposes; they are typically used in a standards laboratory.
 
-8} Difference between Mechanical and Analog Clock
-Electronical components	Mechanical components
-*Electric cell	*Mechanical gares
-*Dail train	*Balence wheel
-*Winding stem	*Main wheel
-9} Hints and Ideas
-10} References/Websites
+## 8} Difference between Mechanical and Analog Clock
+|Electronical components|Mechanical components|
+-------------------------|----------------------
+|*Electric cell	|*Mechanical gares |
+|*Dail train	|*Balence wheel |
+|*Winding stem	|*Main wheel |
+## 9} Hints and Ideas
+## 10} References/Websites
 1.Instructables.com , 2.the DIY networks.com , 3.life hacker.com , 4.Do It Yourself.com , 5.You Tube, 6.craftster.com, 7.vintage Revivals,
 
 Links
